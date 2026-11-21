@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo | CS Importss</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="site">
+
+  <header class="header">
+    <a class="logo" href="index.html"><img src="imagens/logo.svg" alt="CS Importss"></a>
+    <nav>
+      <a href="catalogo.html" class="ativo">Catálogo</a>
+      <a href="sobre.html">Sobre</a>
+    </nav>
+    <span class="espaco"></span>
+    <form class="busca">
+      <input type="search" placeholder="Buscar" aria-label="Buscar">
+      <button type="submit" aria-label="Buscar">🔍︎</button>
+    </form>
+  </header>
+
+  <main>
+    <div class="topo-pagina">
+      <a class="btn" href="index.html">← Voltar para a página inicial</a>
+      <h2 class="titulo-secao" style="margin:0">Catálogo de produtos</h2>
+    </div>
+
+    <!-- Produtos para visualização. (!!!) - Para adicionar, copie um bloco <article class="produto"> e mude as informações -->
+      <!-- Imagens precisam ser 150x150px ou com tamanho que possa ser ajustado automaticamente na proporção (Recomendado 600x600px)-->
+       <!-- Utilize o ID para adicionar na pagina inicial como produto em DESTAQUE-->
+    <section class="produtos">
+
+      <article class="produto" id="produto-0001">
+        <div class="img"><img src="imagens/produto1.png" alt="Cadeira ERGO LITE"></div>
+        <div class="info">
+          <h1>Cadeira ERGO LITE</h1>
+          <h2>Modelo: BCOL-02BKBK</h2>
+          <h3>Código: 822111</h3>
+          <p> Encosto com Revestimento em Mesh - Base em Polipropileno - Ajuste de altura de 10cm - Suporte de até 125kg</p>
+        </div>
+      </article>
+
+      <article class="produto" id="produto-0002">
+        <div class="img"><img src="imagens/produto2.png" alt="Cadeira ERGO MASTER"></div>
+        <div class="info">
+          <h1>Cadeira ERGO MASTER</h1>
+          <h2>Modelo: BCOM-01GLGL</h2>
+          <h3>Código: 748611</h3>
+          <p> Assento e Encosto em Mesh Premium - Encosto de pescoço e apoio de braço ajustáveis - Base em metal cromado, Suporta até 135kg - Certificado BIFMA</p>
+        </div>
+      </article>
+
+      <article class="produto" id="produto-0003">
+        <div class="img"><img src="imagens/produto3.png" alt="Suporte para Monitor"></div>
+        <div class="info">
+          <h1>Suporte para Monitor</h1>
+          <h2>Modelo: BSMTS01-1</h2>
+          <h3>Código: ⚫811911 e ⚪812011</h3>
+          <p> Instalação em Mesa - Compatível com telas de 17" a 32" - Suporta até 9kg - Ajuste de altura até 40cm - Inclinação vertical de ±90°</p>
+        </div>
+      </article>
+
+      <article class="produto" id="produto-0004">
+        <div class="img"><img src="imagens/produto4.png" alt="Monitor TRACE"></div>
+        <div class="info">
+          <h1>Monitor TRACE</h1>
+          <h2>Modelo: 23,8"</h2>
+          <h3>Código: ⚫846711 e ⚪846811</h3>
+          <p>23,8" - 1920x1080 pixels FULL HD - Curvo 2800R - 75Hz - 5ms - Painel VA</p>
+        </div>
+      </article>
+
+      <article class="produto" id="produto-0005">
+        <div class="img"><img src="imagens/produto5.png" alt="SLIMDESK"></div>
+        <div class="info">
+          <h1>SLIMDESK</h1>
+          <h2>Modelo: BG-2002</h2>
+          <h3>Código: ⚫861311 e ⚪786011</h3>
+          <p> Fonte 200W FLEX 1U - Chapa para SPCC de 0,5mm - Suporte de Placa-mãe micro ATX e mini ITX com GPU low profile até 210mm</p>
+        </div>
+      </article>
+
+      <article class="produto" id="produto-0006">
+        <div class="img"><img src="imagens/produto6.png" alt="Gabinete SOUL PRO"></div>
+        <div class="info">
+          <h1>Gabinete SOUL PRO</h1>
+          <h2>Modelo: BG-052</h2>
+          <h3>Código: ⚫833611 e ⚪833711</h3>
+          <p> Suporta até 07 FANs com 3 Pré-instalados - Suporte GPU de até 330mm de comprimento e CPU cooler até 165mm - 4 Slots de expansão</p>
+        </div>
+      </article>
+
+    </section>
+    <p id="sem-resultados" style="display:none;margin-top:1.25rem;font-weight:600;color:var(--azul)">Nenhum produto encontrado.</p>
+  </main>
+
+  <footer class="footer">
+    <img src="imagens/logo.svg" alt="CS Importss">
+    <div class="infos">
+      <p><strong> Entre em Contato:</strong></p>
+      <p>contato@csimportss.com.br</p>
+      <p>(00) 00000-0000</p>
+    </div>
+    <div class="redes">
+      <a href="#" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.100l-.8 1c-.1.200-.3.200-.5.100a6.700 6.700 0 0 1-3.300-2.900c-.2-.4.200-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.300 3 3 0 0 0-.9 2.200 5.200 5.200 0 0 0 1.100 2.800 11.900 11.900 0 0 0 4.600 4.100c1.700.7 2.400.8 3.200.7a2.700 2.700 0 0 0 1.800-1.300 2.200 2.200 0 0 0 .2-1.300c-.1-.1-.3-.2-.6-.3z"/></svg>
+      </a>
+      <a href="https://www.instagram.com/csimpoorts/" aria-label="Instagram">
+        <svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.500A4.500 4.500 0 1 1 7.500 12 4.500 4.500 0 0 1 12 7.500zm0 2A2.500 2.500 0 1 0 14.500 12 2.500 2.500 0 0 0 12 9.500zM17.300 5.800a1.100 1.100 0 1 1-1.100 1.100 1.100 1.100 0 0 1 1.100-1.100z"/></svg>
+      </a>
+    </div>
+  </footer>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
