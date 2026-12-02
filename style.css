@@ -29,6 +29,7 @@ a { color: inherit; text-decoration: none; }
 
 main { flex: 1 0 auto; padding: 1.5rem; }
 
+/* HEADER DA MAIN */
 .header {
   background: var(--azul);
   color: var(--branco);
@@ -61,6 +62,7 @@ main { flex: 1 0 auto; padding: 1.5rem; }
 .busca input { border: 0; padding: .5rem .625rem; flex: 1; outline: none; font: inherit; min-width: 0; }
 .busca button { border: 0; background: transparent; padding: 0 .625rem; cursor: pointer; }
 
+/* DESIGN DO BANNER */
 .banner {
   position: relative;
   background: var(--azul-claro);
@@ -99,11 +101,14 @@ main { flex: 1 0 auto; padding: 1.5rem; }
 .seta.esq { left: .5rem; }
 .seta.dir { right: .5rem; }
 
+/* IMAGENS */
 .produto .img img, .destaque img { width: 100%; height: 100%; object-fit: contain; display: block; }
 .destaque { overflow: hidden; }
 
+/* TITULO*/
 .titulo-secao { margin: 1.75rem 0 .875rem; color: var(--azul); }
 
+/* DESTAQUE DE PRODUTOS */
 .destaques {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(9rem, 100%), 1fr));
@@ -121,6 +126,7 @@ main { flex: 1 0 auto; padding: 1.5rem; }
 }
 .destaque:hover { transform: translateY(-4px); }
 
+/* CATALOGO GERAL */
 .topo-pagina { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
 .btn {
   display: inline-block;
@@ -164,12 +170,14 @@ main { flex: 1 0 auto; padding: 1.5rem; }
 .produto h3 { font-size: .95rem; font-weight: 400; color: #555; margin-bottom: .375rem; }
 .produto p { font-size: .92rem; }
 
+/* PAGINA SOBRE */
 .sobre { max-width: 50rem; margin: 0 auto; }
 .sobre h1 { color: var(--azul); margin: 1rem 0 .625rem; }
 .sobre .contatos { margin: 1.25rem 0; padding: 1rem; background: var(--cinza); border-left: 5px solid var(--azul); }
 .sobre .contatos p { margin: .25rem 0; }
 .sobre .botoes { display: flex; gap: .75rem; flex-wrap: wrap; margin-top: 1.5rem; }
 
+/* FOOTER DAS PAGINAS */
 .footer {
   flex-shrink: 0;
   margin-top: auto;
@@ -190,6 +198,7 @@ main { flex: 1 0 auto; padding: 1.5rem; }
 .footer .redes svg { width: 100%; height: 100%; fill: var(--branco); }
 .footer .redes a:hover svg { fill: #9fd3ea; }
 
+/* RESPONSIVO GERAL */
 @media (max-width: 960px) {
   .header { justify-content: center; }
   .produto { flex-direction: column; }
@@ -197,6 +206,7 @@ main { flex: 1 0 auto; padding: 1.5rem; }
   .footer { justify-content: center; text-align: center; }
 }
 
+/* IMAGEM PARA CELULAR */
 @media (max-width: 600px) {
   html { font-size: 100%; }
   main { padding: 1rem; }
@@ -205,6 +215,8 @@ main { flex: 1 0 auto; padding: 1.5rem; }
   .seta { font-size: .8rem; padding: .125rem; }
 }
 
+
+/* BOTAO WHATSAPP NO PRODUTO */
 .btn-wpp {
   display: inline-block;
   margin: .25rem 0 .75rem;
@@ -218,6 +230,7 @@ main { flex: 1 0 auto; padding: 1.5rem; }
 }
 .btn-wpp:hover { background: #1ebe5a; }
 
+/* FILTRO POR CATEGORIA */
 .filtros { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.25rem; }
 .filtros:empty { display: none; }
 .filtros button {
@@ -233,5 +246,6 @@ main { flex: 1 0 auto; padding: 1.5rem; }
 .filtros button:hover { background: var(--cinza); }
 .filtros button.ativo { background: var(--azul); color: var(--branco); }
 
+/* SEM RESULTADOS */
 .sem-resultados { margin-top: 1.25rem; font-weight: 600; color: var(--azul); }
 .sem-resultados a { text-decoration: underline; }
